@@ -7,8 +7,8 @@ An offline accounts-payable reconciler for Agentware Track 6 Open. It reads invo
 With Git and Python 3.11+ installed, clone the public repository. On Linux, if the `python` command is unavailable, use `python3 -m venv .venv` on the third line.
 
 ```sh
-git clone https://github.com/tonythunder/nightshift-ap nightshift-ap
-cd nightshift-ap
+git clone https://github.com/tonythunder/nightshift-ap-release nightshift-ap-release
+cd nightshift-ap-release
 python -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python verify.py acceptance
@@ -17,8 +17,8 @@ python -m venv .venv
 On Windows PowerShell, use this sequence:
 
 ```powershell
-git clone https://github.com/tonythunder/nightshift-ap nightshift-ap
-cd nightshift-ap
+git clone https://github.com/tonythunder/nightshift-ap-release nightshift-ap-release
+cd nightshift-ap-release
 python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 .\.venv\Scripts\python verify.py acceptance
