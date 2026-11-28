@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+sandbox/
+fixtures/
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
